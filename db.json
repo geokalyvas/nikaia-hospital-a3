@@ -1,0 +1,443 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "m.papadopoulou@email.gr",
+      "password": "1234",
+      "role": "patient",
+      "isSurgeon": false,
+      "fullName": "Μαρία Παπαδοπούλου",
+      "amka": "14058401234",
+      "dob": "14/05/1984",
+      "phone": "6971234567",
+      "bloodType": "A+",
+      "allergies": "Αλλεργία στην Πενικιλίνη",
+      "chronicConditions": "Υποθυρεοειδισμός"
+    },
+    {
+      "id": 2,
+      "username": "g.nikolaou@email.gr",
+      "password": "1234",
+      "role": "patient",
+      "isSurgeon": false,
+      "fullName": "Γεώργιος Νικολάου",
+      "amka": "22087904512",
+      "dob": "22/08/1979",
+      "phone": "6945551234",
+      "bloodType": "O+",
+      "allergies": "Καμία γνωστή",
+      "chronicConditions": "Κανένα"
+    },
+    {
+      "id": 3,
+      "username": "k.dimitriou@email.gr",
+      "password": "1234",
+      "role": "patient",
+      "isSurgeon": false,
+      "fullName": "Κωνσταντίνος Δημητρίου",
+      "amka": "11036509876",
+      "dob": "11/03/1965",
+      "phone": "6932211445",
+      "bloodType": "B+",
+      "allergies": "Καμία γνωστή",
+      "chronicConditions": "Αρτηριακή Υπέρταση"
+    },
+    {
+      "id": 4,
+      "username": "n.papadakis@nikaia-hosp.gr",
+      "password": "1234",
+      "role": "doctor",
+      "isSurgeon": false,
+      "fullName": "Δρ. Νικόλαος Παπαδάκης",
+      "specialty": "Παιδίατρος",
+      "department": "Παιδιατρική Κλινική",
+      "title": "Διευθυντής Παιδιατρικής Κλινικής",
+      "office": "Κτίριο Β, Ισόγειο, Γρ. 104",
+      "phone": "213-2077152",
+      "education": "Ιατρική Σχολή ΕΚΠΑ, Διδακτορικό Παιδιατρικής Λοιμωξιολογίας",
+      "specialization": "Παιδιατρικές Λοιμώξεις",
+      "experienceYears": 18,
+      "bio": "18 έτη στο ΕΣΥ. Ειδίκευση στις παιδιατρικές λοιμώξεις και στην επείγουσα παιδιατρική φροντίδα."
+    },
+    {
+      "id": 5,
+      "username": "e.makri@nikaia-hosp.gr",
+      "password": "1234",
+      "role": "doctor",
+      "isSurgeon": true,
+      "fullName": "Δρ. Ελένη Μακρή",
+      "specialty": "Γενική & Λαπαροσκοπική Χειρουργική",
+      "department": "Α' Χειρουργική Κλινική",
+      "title": "Διευθύντρια Α' Χειρουργικής Κλινικής",
+      "office": "Κτίριο Α, 3ος Όροφος, Γρ. 302",
+      "phone": "213-2077310",
+      "education": "Ιατρική Σχολή ΑΠΘ, Μετεκπαίδευση στη Λαπαροσκοπική Χειρουργική (Λονδίνο)",
+      "specialization": "Λαπαροσκοπική Χειρουργική",
+      "experienceYears": 15,
+      "bio": "15 έτη στο ΕΣΥ. Καταχωρημένη ιατρός-χειρουργός, υπεύθυνη Ενιαίας Λίστας Χειρουργείων Α' Χειρουργικής."
+    },
+    {
+      "id": 6,
+      "username": "k.alexiou@nikaia-hosp.gr",
+      "password": "1234",
+      "role": "doctor",
+      "isSurgeon": false,
+      "fullName": "Δρ. Κωνσταντίνος Αλεξίου",
+      "specialty": "Παθολόγος",
+      "department": "Παθολογική Κλινική",
+      "title": "Επιμελητής Α' Παθολογίας",
+      "office": "Κτίριο Α, 1ος Όροφος, Γρ. 112",
+      "phone": "213-2077220",
+      "education": "Ιατρική Σχολή Πανεπιστημίου Πατρών, ΜΔΕ Εσωτερικής Παθολογίας",
+      "specialization": "Μεταβολικά Νοσήματα & Θυρεοειδής",
+      "experienceYears": 12,
+      "bio": "12 έτη στο ΕΣΥ. Παρακολούθηση χρόνιων παθολογικών νοσημάτων και προληπτικής ιατρικής."
+    }
+  ],
+  "availabilities": [
+    {
+      "id": 1,
+      "doctorId": 4,
+      "type": "outpatient",
+      "dayOfWeek": "Δευτέρα",
+      "date": "2027-01-11",
+      "period": "Πρωί",
+      "slots": ["09:00", "09:30", "10:00", "10:30", "11:00"]
+    },
+    {
+      "id": 2,
+      "doctorId": 4,
+      "type": "outpatient",
+      "dayOfWeek": "Τετάρτη",
+      "date": "2027-01-13",
+      "period": "Πρωί",
+      "slots": ["09:00", "09:30", "10:00", "11:00"]
+    },
+    {
+      "id": 3,
+      "doctorId": 4,
+      "type": "outpatient",
+      "dayOfWeek": "Παρασκευή",
+      "date": "2027-01-15",
+      "period": "Απόγευμα",
+      "slots": ["16:00", "16:30", "17:00", "17:30"]
+    },
+    {
+      "id": 4,
+      "doctorId": 5,
+      "type": "outpatient",
+      "dayOfWeek": "Δευτέρα",
+      "date": "2027-01-11",
+      "period": "Πρωί",
+      "slots": ["09:00", "09:30", "10:00", "10:30", "11:00"]
+    },
+    {
+      "id": 5,
+      "doctorId": 5,
+      "type": "outpatient",
+      "dayOfWeek": "Τετάρτη",
+      "date": "2027-01-13",
+      "period": "Πρωί",
+      "slots": ["09:30", "10:00", "10:30", "11:00"]
+    },
+    {
+      "id": 6,
+      "doctorId": 5,
+      "type": "surgery",
+      "dayOfWeek": "Τρίτη",
+      "date": "2027-01-12",
+      "period": "Πρωί",
+      "slots": ["08:00 - 14:30"]
+    },
+    {
+      "id": 7,
+      "doctorId": 5,
+      "type": "surgery",
+      "dayOfWeek": "Πέμπτη",
+      "date": "2027-01-14",
+      "period": "Πρωί",
+      "slots": ["08:00 - 14:30"]
+    },
+    {
+      "id": 8,
+      "doctorId": 6,
+      "type": "outpatient",
+      "dayOfWeek": "Τρίτη",
+      "date": "2027-01-12",
+      "period": "Πρωί",
+      "slots": ["09:00", "09:30", "10:00", "10:30"]
+    },
+    {
+      "id": 9,
+      "doctorId": 6,
+      "type": "outpatient",
+      "dayOfWeek": "Πέμπτη",
+      "date": "2027-01-14",
+      "period": "Απόγευμα",
+      "slots": ["15:30", "16:00", "16:30", "17:00"]
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 4,
+      "date": "2027-01-11",
+      "dayOfWeek": "Δευτέρα",
+      "time": "09:30",
+      "reason": "Παιδιατρική εξέταση / Πυρετός",
+      "status": "scheduled",
+      "reviewed": false
+    },
+    {
+      "id": 2,
+      "patientId": 3,
+      "doctorId": 4,
+      "date": "2027-01-11",
+      "dayOfWeek": "Δευτέρα",
+      "time": "09:00",
+      "reason": "Τακτικός παιδιατρικός έλεγχος",
+      "status": "scheduled",
+      "reviewed": false
+    },
+    {
+      "id": 3,
+      "patientId": 2,
+      "doctorId": 4,
+      "date": "2027-01-11",
+      "dayOfWeek": "Δευτέρα",
+      "time": "10:30",
+      "reason": "Ακυρωμένο ραντεβού (απελευθερώθηκε)",
+      "status": "cancelled",
+      "reviewed": false
+    },
+    {
+      "id": 4,
+      "patientId": 1,
+      "doctorId": 5,
+      "date": "2026-10-15",
+      "dayOfWeek": "Πέμπτη",
+      "time": "10:30",
+      "reason": "Χειρουργική εκτίμηση χολολιθίασης",
+      "status": "completed",
+      "reviewed": false
+    },
+    {
+      "id": 5,
+      "patientId": 2,
+      "doctorId": 5,
+      "date": "2027-01-13",
+      "dayOfWeek": "Τετάρτη",
+      "time": "10:00",
+      "reason": "Πρώτη χειρουργική επίσκεψη",
+      "status": "scheduled",
+      "reviewed": false
+    },
+    {
+      "id": 6,
+      "patientId": 1,
+      "doctorId": 6,
+      "date": "2026-05-12",
+      "dayOfWeek": "Τρίτη",
+      "time": "09:30",
+      "reason": "Έλεγχος θυρεοειδούς & λοίμωξη αναπνευστικού",
+      "status": "completed",
+      "reviewed": true
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "createdAt": "2026-05-12",
+      "createdByDoctorId": 6,
+      "createdByDoctorName": "Δρ. Κωνσταντίνος Αλεξίου",
+      "entries": [
+        {
+          "id": 101,
+          "date": "2026-05-12",
+          "doctorId": 6,
+          "doctorName": "Δρ. Κωνσταντίνος Αλεξίου",
+          "department": "Παθολογική Κλινική",
+          "diagnosis": "Εποχική λοίμωξη αναπνευστικού & έλεγχος θυρεοειδούς.",
+          "notes": "Αρχική δημιουργία φακέλου ασθενούς. Καταγράφηκε αλλεργία στην Πενικιλίνη. Σύσταση για Levothyroxine 100mcg."
+        },
+        {
+          "id": 102,
+          "date": "2026-10-15",
+          "doctorId": 5,
+          "doctorName": "Δρ. Ελένη Μακρή",
+          "department": "Α' Χειρουργική Κλινική",
+          "diagnosis": "Χολολιθίαση (ICD-10: K80).",
+          "notes": "Υπερηχογράφημα άνω κοιλίας θετικό. Ενημέρωση υπάρχοντος φακέλου και εγγραφή στην Ενιαία Λίστα Χειρουργείων για λαπαροσκοπική χολοκυστεκτομή."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "patientId": 3,
+      "createdAt": "2026-09-20",
+      "createdByDoctorId": 5,
+      "createdByDoctorName": "Δρ. Ελένη Μακρή",
+      "entries": [
+        {
+          "id": 201,
+          "date": "2026-09-20",
+          "doctorId": 5,
+          "doctorName": "Δρ. Ελένη Μακρή",
+          "department": "Α' Χειρουργική Κλινική",
+          "diagnosis": "Δεξιά βουβωνοκήλη.",
+          "notes": "Σύσταση για προγραμματισμένη αποκατάσταση με πλέγμα."
+        }
+      ]
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 6,
+      "doctorName": "Δρ. Κωνσταντίνος Αλεξίου",
+      "medication": "Levothyroxine 100mcg (1 δισκίο κάθε πρωί)",
+      "otherMedications": "Βιταμίνη D3 2000 IU",
+      "examNotes": "Εξετάσεις_Θυρεοειδούς_TSH_10_2026.pdf",
+      "status": "approved",
+      "barcode": "2026-RX-88412",
+      "rejectionReason": "",
+      "createdAt": "2026-10-20"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "doctorId": 5,
+      "doctorName": "Δρ. Ελένη Μακρή",
+      "medication": "Paracetamol 1000mg (Παυσίπονο για χολολιθίαση)",
+      "otherMedications": "Levothyroxine 100mcg",
+      "examNotes": "Υπέρηχος_Άνω_Κοιλίας_10_2026.pdf",
+      "status": "pending",
+      "barcode": "",
+      "rejectionReason": "",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "doctorId": 5,
+      "doctorName": "Δρ. Ελένη Μακρή",
+      "medication": "Αμοξυκιλλίνη 1000mg (Αντιβιοτικό)",
+      "otherMedications": "Levothyroxine 100mcg",
+      "examNotes": "Αίτημα ασθενούς λόγω ενόχλησης",
+      "status": "pending",
+      "barcode": "",
+      "rejectionReason": "",
+      "createdAt": "2026-12-21"
+    },
+    {
+      "id": 4,
+      "patientId": 1,
+      "doctorId": 6,
+      "doctorName": "Δρ. Κωνσταντίνος Αλεξίου",
+      "medication": "Αμπικιλλίνη 500mg",
+      "otherMedications": "Levothyroxine 100mcg",
+      "examNotes": "Προηγούμενο αίτημα",
+      "status": "rejected",
+      "barcode": "",
+      "rejectionReason": "Καταγεγραμμένη αλλεργία στην Πενικιλίνη στον ιατρικό σας φάκελο & ανάγκη κλινικής εξέτασης.",
+      "createdAt": "2026-11-05"
+    }
+  ],
+  "surgeries": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "patientName": "Μαρία Παπαδοπούλου",
+      "patientAmka": "14058401234",
+      "surgeonId": 5,
+      "surgeonName": "Δρ. Ελένη Μακρή",
+      "department": "Α' Χειρουργική Κλινική",
+      "condition": "Χολολιθίαση (Κωδ. ICD-10: K80) — Λαπαροσκοπική Χολοκυστεκτομή",
+      "severity": "Μεσαία",
+      "estimatedDuration": "90 λεπτά",
+      "status": "Σε αναμονή προγραμματισμού",
+      "queuePosition": 3,
+      "estimatedWait": "2-3 μήνες",
+      "proposedDate": "2027-01-20 08:30",
+      "notificationSent": true,
+      "patientResponse": "pending",
+      "surgicalReport": "",
+      "completedDate": ""
+    },
+    {
+      "id": 2,
+      "patientId": 3,
+      "patientName": "Κωνσταντίνος Δημητρίου",
+      "patientAmka": "11036509876",
+      "surgeonId": 5,
+      "surgeonName": "Δρ. Ελένη Μακρή",
+      "department": "Α' Χειρουργική Κλινική",
+      "condition": "Βουβωνοκήλη — Αποκατάσταση με πλέγμα",
+      "severity": "Υψηλή",
+      "estimatedDuration": "60 λεπτά",
+      "status": "Προγραμματισμένο Χειρουργείο",
+      "queuePosition": 1,
+      "estimatedWait": "Προγραμματισμένο",
+      "proposedDate": "2027-01-14 09:00",
+      "notificationSent": true,
+      "patientResponse": "accepted",
+      "surgicalReport": "",
+      "completedDate": ""
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "patientName": "Μαρία Παπαδοπούλου",
+      "patientAmka": "14058401234",
+      "surgeonId": 5,
+      "surgeonName": "Δρ. Ελένη Μακρή",
+      "department": "Α' Χειρουργική Κλινική",
+      "condition": "Οξεία Σκωληκοειδίτιδα — Λαπαροσκοπική Σκωληκοειδεκτομή",
+      "severity": "Υψηλή",
+      "estimatedDuration": "45 λεπτά",
+      "status": "Ολοκληρωμένο",
+      "queuePosition": 0,
+      "estimatedWait": "Ολοκληρωμένο",
+      "proposedDate": "2025-02-14 10:00",
+      "notificationSent": true,
+      "patientResponse": "accepted",
+      "surgicalReport": "Χορήγηση γενικής αναισθησίας, επιτυχής λαπαροσκοπική αφαίρεση χωρίς επιπλοκές. Ομαλή μετεγχειρητική πορεία. Εξιτήριο 16/02/2025.",
+      "completedDate": "2025-02-14"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "appointmentId": 6,
+      "patientId": 1,
+      "patientName": "Μαρία Παπαδοπούλου",
+      "doctorId": 6,
+      "rating": 5,
+      "comment": "Πολύ προσεκτικός, κατέγραψε αμέσως την αλλεργία μου στον φάκελο.",
+      "date": "2026-05-13"
+    },
+    {
+      "id": 2,
+      "appointmentId": 99,
+      "patientId": 3,
+      "patientName": "Κωνσταντίνος Δημητρίου",
+      "doctorId": 4,
+      "rating": 5,
+      "comment": "Εξαιρετικός παιδίατρος, άμεση εξυπηρέτηση στα εξωτερικά ιατρεία.",
+      "date": "2026-09-10"
+    },
+    {
+      "id": 3,
+      "appointmentId": 98,
+      "patientId": 3,
+      "patientName": "Κωνσταντίνος Δημητρίου",
+      "doctorId": 5,
+      "rating": 5,
+      "comment": "Πολύ συνεπής στην ώρα του ραντεβού, εξήγησε αναλυτικά τη διαδικασία της επέμβασης.",
+      "date": "2026-10-02"
+    }
+  ]
+}
